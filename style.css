@@ -1,0 +1,113 @@
+body{
+    margin: 0;
+}
+
+nav{
+    height: 100px;
+    background-color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+#logo-navbar{
+    width: auto;
+    height: 80px;
+    border-radius: 20px;
+}
+
+.nav-item a{
+    color: white 
+}
+
+.nav-item a:hover{
+    color: goldenrod;
+}
+button{
+    color: blue;
+}
+
+input{
+    width: 300px;
+}
+
+.banner1{
+    margin-top: 10px;
+    height: 600px;
+}
+
+.apresentacao{
+    padding-top: 110px;
+    /* margin-bottom: 110px; */
+    text-align: center;
+    padding-bottom: 110px;
+}
+
+.apresentacao h1{
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: goldenrod;
+}
+.apresentacao p{
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+.apresentacao-text{
+    background: linear-gradient(to bottom, black, goldenrod,rgb(0, 0, 0));
+}
+
+.div-carrossel{
+    padding-bottom: 40px;
+}
+
+.card-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+}
+
+.card img{
+    width: 499px;
+    padding: 5px;
+    border-radius: 30px;
+    height: 700px;
+}
+
+.card{
+    width: 500px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+#titulo-promo{
+    margin: 50px;
+    text-align: center;
+    font-size: 60px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: white;
+}
+
+#degrade{
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(to bottom,rgb(0, 0, 0),white);
+    }
+
+footer{
+    margin-top: 50px;
+    background-color: goldenrod;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 30px;
+}
